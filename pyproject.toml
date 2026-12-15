@@ -1,0 +1,17 @@
+[project]
+name = "agrivision"
+version = "0.1.0"
+description = "AgriVision is a python project"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.1",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+agrivision = "agrivision:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
